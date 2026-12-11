@@ -9,23 +9,26 @@ Entry for the [Make.fun bounty "Funniest One-Line Excuse for Being Late"](https:
 
 Run it with: `python3 main.py` — it writes the excuse line to `/output/entry.txt`.
 
-## The line
+## The line (v2)
 
-> A goose claimed the crosswalk, and I respect the law.
+> A duckling imprinted on me at the crossing; I'm a father now.
 
-53 characters, one sentence. `main.py` writes it to `/output/entry.txt`.
+61 characters, one sentence. `main.py` writes it to `/output/entry.txt`.
 
 ## Why this line
 
-Built with the copywriter method: 25 candidate excuses drafted, then a
-5-pass edit (structure, cuts, clarity, voice, power). This one won because:
+v1 ("A goose claimed the crosswalk, and I respect the law.") placed 29th of
+2,970 in round 1 — close to the paid top 10, but a single beat with an
+abstract punch. v2 was built with the copywriter method (25 candidates, then
+a 5-pass edit: structure, cuts, clarity, voice, power) and submitted only
+after beating v1 head-to-head on the judge's criteria in order:
 
-- it is an excuse for being late (blocked en route);
-- the turn is unexpected — a goose, not the obvious traffic/alarm/cat route;
-- it is tight (54 characters, lands fast);
-- the joke is an inversion: the speaker was not merely blocked, they chose
-  to obey the goose;
-- it is worth repeating to a friend.
+- it is plainly an excuse for being late (stopped at a crossing);
+- it gets two laughs instead of one — the imprinting, then the deadpan
+  claim of fatherhood;
+- the turn is rarer than a goose at a crossing, a familiar meme image;
+- it stays tight at 61 characters, with the strongest words last;
+- "I'm a father now" is the part worth repeating to a friend.
 
-Rejected runners-up: the tortoise overtake ("Legally, I couldn't overtake")
-and the wedding shortcut — both funny, both slower and longer than the goose.
+Runner-up: "I took a shortcut through a marathon and had to finish
+respectably." — visual and tight, but a single beat.
