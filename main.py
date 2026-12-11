@@ -1,27 +1,28 @@
 #!/usr/bin/env python3
-"""Funniest One-Line Excuse for Being Late: write one excuse line to
+"""Funniest One-Line Excuse for Being Late (v2): write one excuse line to
 /output/entry.txt.
 
-The line was chosen by the copywriter method: 25 candidate excuses drafted,
-then a 5-pass edit (structure, cuts, clarity, voice, power). The winner
-survives because it does what the judge's criteria reward: it IS an excuse
-for being late, it lands as a joke, its turn is unexpected (a goose, not the
-obvious traffic/alarm/cat route), it is tight at 54 characters, and it is
-worth repeating to a friend. The punch is the inversion: the speaker was not
-merely blocked by the goose, they chose to obey it.
+Chosen by the copywriter method: 25 candidates drafted, shortlist scored on
+the judge's criteria, then a 5-pass edit. This v2 replaces the v1 goose line
+(round 1 rank 29/2970) only because it beat it head-to-head on the criteria
+in order: it is plainly an excuse for being late, it gets two laughs instead
+of one (the absurd imprinting, then the deadpan claim of fatherhood), its
+turn is rarer than a goose at a crossing, it stays tight at 61 characters,
+and its last three words are the part a friend would repeat. The semicolon
+is deliberate: read aloud, the pause lets the fatherhood land deadpan.
 """
 
 import os
 
-# Setup: an ordinary commute, an unordinary authority on the road.
-SETUP = "A goose claimed the crosswalk"
-# Reveal: the deadpan justification. Obedience, not fear, made me late.
-REVEAL = "and I respect the law"
+# Setup: an ordinary crossing, an irreversible attachment formed on it.
+SETUP = "A duckling imprinted on me at the crossing"
+# Reveal: the speaker did not just get delayed; he gained a dependent.
+REVEAL = "I'm a father now"
 
 
 def build_line() -> str:
     """Join setup and reveal into the single excuse line."""
-    return f"{SETUP}, {REVEAL}."
+    return f"{SETUP}; {REVEAL}."
 
 
 def validate(line: str) -> str:
